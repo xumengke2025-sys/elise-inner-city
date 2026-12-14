@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a1b2b">
+<title>给你的 OC 折一座城 · 创作提示词</title>
+<style>
+:root{color-scheme:dark;--g:#edc181;--f:#fff0cf;--p:#c4d1d8;--line:#be955e63;--b:#0a1b2b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--f);background:radial-gradient(ellipse 68% 55% at 66% 7%,#234359 0%,transparent 92%),linear-gradient(158deg,#0c2539 0%,#0b1b2d 50%,#081521 100%);min-height:100vh;font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:clamp(20px,4vw,44px) 25px 24px}
+h1,h2,.cap{font-family:"STZhongsong","Songti SC","Noto Serif CJK SC",SimSun,serif}
+h1{width:fit-content;font-size:clamp(29px,4.5vw,46px);letter-spacing:.05em;margin:.32em 0 .2em;line-height:1.35}
+p{margin:0;color:var(--p)}
+header{display:flex;align-items:center;justify-content:space-between;min-height:172px;gap:10px;margin-bottom:24px}
+.cap{color:var(--g);letter-spacing:.17em;font-weight:bold;font-size:15px}
+small{color:#c7ac82;letter-spacing:.2em;font:12px Georgia,serif;margin-left:6px}
+header p{max-width:34em;font-size:15px}
+header svg{width:30%;max-height:194px;flex-shrink:0;overflow:visible}
+nav{display:flex;gap:25px;margin-top:6px;border-bottom:1px solid var(--line)}
+button,a{font:inherit;letter-spacing:.03em;cursor:pointer;border:0;background:none;color:var(--g);text-decoration:none}
+nav button{padding:9px 1px 12px;color:#c6d3dc;font-size:17px;display:flex;gap:9px;align-items:center;border-bottom:3px solid transparent;margin-bottom:-1px}
+nav button b{font:italic 15px Georgia;color:#dcb880}
+nav button[aria-pressed=true]{color:var(--f);border-color:var(--g);font-weight:600}
+nav button:hover{color:#fff6e4}
+:focus-visible{outline:2px solid #9edde9;outline-offset:4px}
+.store{display:flex;gap:16px;justify-content:space-between;align-items:center;margin:21px 0 17px}
+.store p{font-size:15px;max-width:36em}
+.copy{padding:11px 23px;border-radius:6px;font-size:16px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#172430;background:linear-gradient(100deg,#f8d99b,#e9b77a);box-shadow:0 3px 12px #04081070}
+.copy:hover{background:#ffe5b7}
+.copy svg{width:18px;height:18px}
+textarea{display:block;resize:vertical;width:100%;padding:20px 23px;min-height:210px;height:clamp(265px,40vh,500px);font:15px/1.85 "Microsoft YaHei",system-ui,sans-serif;background:#07142385;border:1px solid var(--line);border-radius:6px;color:#f7f0dd;scrollbar-color:#a88458 #091827}
+textarea::selection{background:#a75c25;color:white}
+footer,.sub{display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:14px;flex-wrap:wrap;margin-top:13px}
+footer{border-top:1px solid var(--line);padding:16px 0 4px;margin-top:22px}
+footer p{font-size:13px;flex:1 1 300px;color:#afc2cf}
+footer a,.sub a,.sub button{padding:3px 0;color:var(--g);text-decoration:underline;text-underline-offset:5px;text-decoration-color:#e8bf7870}
+footer a:hover,.sub a:hover,.sub button:hover{color:#fff}
+#msg{color:#a8e8dd;min-height:1.65em;flex:1 1 15em}
+@media(max-width:680px){
+  main{padding:23px 17px 20px}header{position:relative;min-height:0;margin-bottom:19px}
+  header svg{position:absolute;width:81px;right:2px;top:-13px;opacity:.95}
+  h1{font-size:clamp(23px,6vw,30px);max-width:calc(100vw - 97px);margin-bottom:13px}
+  header p,.store p{font-size:14px}
+  .cap{font-size:13px}small{font-size:11px}
+  nav{justify-content:space-between;gap:4px}
+  nav button{font-size:15px;gap:5px;padding:8px 1px}
+  .store{align-items:stretch;flex-direction:column;gap:11px;margin:16px 0 12px}
+  textarea{font-size:16px;height:35svh;padding:14px;line-height:1.65}
+  .sub{margin-top:7px;gap:5px 17px}#msg{flex-basis:100%}
+  footer{gap:10px;margin-top:14px;padding-top:10px}
+  footer a{font-size:15px}
+}
+@media(max-width:365px){header svg{width:54px;top:-3px}nav button b{display:none}h1{max-width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="cap">心中之城 <small>✦ &nbsp; ÉLISE &nbsp; 1786</small></div>
+    <h1>给你的 OC 折一座城</h1>
+    <p>可附上自己的角色图，也可以让编程助手从零设计。</p>
+  </div>
+  <svg viewBox="0 0 280 200" fill="none" aria-hidden="true">
+    <defs>
+      <radialGradient id="moon"><stop stop-color="#fff7d5"/><stop offset="1" stop-color="#e6b26c"/></radialGradient>
+      <path id="star" d="M0-9 1.4-1.4 8 0 1.4 1.4 0 9-1.4 1.4-8 0-1.4-1.4Z" fill="#f7d79a"/>
+      <g id="house" stroke="#e4b662" stroke-width=".7" stroke-linejoin="round">
+        <path d="M0 0V-30L12-45 24-30V0Z" fill="#e8cb94"/><path d="M24 0V-30L37-36V-7Z" fill="#214658"/>
+        <path d="M-2-29L12-49 26-29 40-35 27-54 12-49" fill="#ac463b"/><path d="M12-49 26-29 40-35 27-54Z" fill="#712c2a"/>
+        <path d="M6-22v6m11-6v6M6-11v6m11-6v6M11-34v5" stroke="#112a3a" stroke-width="3.9"/>
+        <path d="M29-28v6m4-8v6m-4 9v6m4-8v6" stroke-width="2"/>
+      </g>
+    </defs>
+    <g stroke="#efc781" opacity=".45" stroke-width=".7"><circle cx="139" cy="100" r="92"/><circle cx="139" cy="100" r="84" stroke-dasharray="1 5"/><path d="M9 99h260M139 0v199M56 19l164 163M222 19 59 182"/></g>
+    <circle cx="139" cy="100" r="70" fill="url(#moon)"/>
+    <g fill="#e7b974"><use href="#star" transform="translate(35 55)"/><use href="#star" transform="translate(225 29) scale(.75)"/><use href="#star" transform="translate(261 78) scale(.6)"/><use href="#star" transform="translate(153 20) scale(.5)"/></g>
+    <path d="m26 123 111-20 118 20-118 49Z" fill="#223f4e" stroke="#f1c47e"/>
+    <g fill="#143040" stroke="#eec37b" stroke-width="1.1" stroke-linejoin="round">
+      <path d="m27 124 110 49 117-49-43 37-74 23-70-23Z"/><path d="m27 124 57 38 53 11-69-12Zm227 0-61 38-56 11 74-12Z" fill="#943a31"/>
+      <path d="M104 110V69l17-18 18 18v69l-35-8Z" fill="#c99358"/><path d="m139 69 11-6v65l-11 10Z"/>
+      <path d="m101 69 19-44 22 44 10-6-19-33-13-5" fill="#17384c"/><path d="M120 25V11l17 5-17 4" fill="#c24c36"/>
+      <path d="M112 109v11m10-11v14m10-12v14" stroke="#153445" stroke-width="4"/>
+      <circle cx="121" cy="85" r="13" fill="#0e2536" stroke-width="2.1"/><path d="m115 80 6 5 5-9"/>
+    </g>
+    <use href="#house" transform="translate(50 130) scale(.92)"/><use href="#house" transform="translate(77 141) scale(.85)"/>
+    <use href="#house" transform="translate(183 130) scale(1.18)"/><use href="#house" transform="translate(151 145) scale(.99)"/>
+    <path d="m65 143 73 30 72-30-72 12Z" stroke="#f0ca82" fill="#f4d8a8"/><path d="M138 173v-18l72-12Z" fill="#a46736"/>
+    <use href="#star" transform="translate(138 179) scale(.8)"/>
+  </svg>
+</header>
+<nav aria-label="选择创作方式">
+  <button type="button" data-i="0" aria-pressed="true"><b>I</b>从零创作</button>
+  <button type="button" data-i="1" aria-pressed="false"><b>II</b>改造源码</button>
+  <button type="button" data-i="2" aria-pressed="false"><b>III</b>精简版</button>
+</nav>
+<section aria-label="创作提示词">
+  <div class="store">
+    <p id="note"></p>
+    <button type="button" class="copy" id="copy"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="7" width="11" height="11" rx="1.8"/><path d="M4 13H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v1"/></svg><span>一键复制完整提示词</span></button>
+  </div>
+  <textarea id="text" aria-label="可编辑提示词" spellcheck="false" autocomplete="off"></textarea>
+  <div class="sub">
+    <span id="msg" aria-live="polite"></span>
+    <button id="save" type="button">下载 TXT</button>
+    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">打开 ChatGPT ↗</a>
+  </div>
+</section>
+<footer>
+  <p>快捷链接只传递原始精简版，可能直接发送。模型需自行选择。若未预填，请用上方复制。</p>
+  <a id="quick" target="_blank" rel="noopener noreferrer">用精简版发起对话 ↗</a>
+</footer>
+</main>
+<script>
+const originals=["请直接为我的原创角色（OC）制作一款可操作的 3D 网页作品《心中之城》，再用实机里的同一套模型剪一条能发社交媒体的宣传片。请执行到可运行、可验证、可交付。你可以自己决定未指定的美术和技术细节。\n\n【主角与内心】\n如有我提供的 OC 原稿、三视图或设定，优先保持其发型、脸型、身材比例、衣装、配色与标志物。若没有，请原创一位 18 世纪西欧奇幻世界的成年角色，给出名字、职业、一件随身小物，以及一句不敢说出口的话。无需先向我索取资料。只保留这一个角色和内心世界。把随身小物的轮廓或机关设计成城市的中心地标，让它同时出现在人物近景和全城远景。\n\n【一座城市，十二种情绪】\n同一座城市在眼前发生连续、可逆的三维形变。用 Three.js 和 WebGL 2 建立有高低错落街巷、成片屋顶、桥梁、街灯和钟楼的立体纸雕城，街区能绕折痕翻起。建筑的位置和身份应可追踪。强度为 0% 时所有情绪回到同一座城，50% 时能看见真实中间形态，100% 时每种情绪都有清晰独特的轮廓。从任意一种切到另一种，包括连续快速点击，都从当前状态平滑过渡。禁止轮换十二张图、整场淡入淡出或只换色。\n\n平静让街区随呼吸起伏，喜悦让屋顶开花，期待让塔楼和气球升空，爱意让隔岸的路架桥相接。焦虑让齿轮和钟针错拍，恐惧让街区向内折成壳，愤怒让纸刺冲出裂缝，悲伤让水位上涨、纸船漂起。孤独让桥面垂下、街区漂远，怀念让街巷折回旧书，释然让屋顶折平、纸鹤飞起，希望让街区舒展出双翼。若已有角色设定，可替换具体意象，保留十二种不同的结构变化。\n\n【人物与画面】\n画面要像可转动的手工艺术品。以纸纤维、烫金边、层叠折痕、暖窗光、柔和投影和有纵深的天空统一风格。主角必须是完整的三维角色，正侧背都成立，有骨骼、自然落脚、呼吸、眨眼、衣摆或发梢的次级动作。步速、神态、环境声随情绪和强度变化。镜头切换始终跟随同一个人物实例，避免分身、拖影、贴片转身、脚滑和明显穿模。只有正面原稿时，请说明哪些侧背细节是推定的。\n\n【交互与节奏】\n开场从人物的脸和随身物退到整座城展开。默认自动演示，手动选择即停。页面只保留情绪名、每种一句简短的第一人称心声、强度滑块和必要图标。支持鼠标或触摸旋转缩放、近景跟拍、复位、暂停、隐藏界面、静音和减少动画。移动端横竖屏均可操作。不要增加任务、NPC、问卷或外部世界。提供无需账号、服务器或联网就能玩的入口，优先单文件 HTML。\n\n【执行与交付】\n先跑通一个可操作的片段。让“孤独”从 0% 逐渐推到 100%，再切换“爱意”让桥接回来。确认形变和落脚可信后，继续完成其余情绪，不用停下来等我确认。用真实浏览器测试离线加载、12 个状态、0/50/100% 强度、中途改选、全程只有一个角色、侧背跟拍和窄屏触控。看过实机截图再修正构图和性能问题。只使用原创、我提供或有明确授权的资源，附来源与许可。\n\n从完成的三维场景实际取景，为竖屏 1080×1920、30 fps 的约 60 秒短片单独设计镜头。开头两秒给出人物和第一次形变，用随身物匹配切到中心地标。让节奏从喜悦逐渐加快，在孤独处留白，经释然转向希望，片名收尾。配原创或有授权的音乐、折纸和环境拟音，少量字幕，不放操作界面。另附一段不中断的实机操作演示、竖屏封面与一段中文发布文案。\n\n交付可玩文件、可重建源码、操作说明、实际截图、宣传片和验证结果。若环境只能输出文字，请先给出可运行的完整代码与构建、渲染命令。不能执行的测试或导出请明确列出，不要把概念图当实机，也不要声称已经生成未产出的文件。未经我明确同意，不要上传或对外发布。","请为我的 OC 制作一座可玩的心城。优先读取我提供的《心中之城 · 艾莉丝》5.0 工程，项目公开地址为 https://github.com/xumengke2025-sys/elise-inner-city 。如没有附件，先查看该仓库的 v5.0.0 版本。先阅读 README.md 和许可说明，识别可用素材。在授权范围内用独立目录保留原作。未明确许可改编的部分请按机制独立实现，使用自己的美术和音频。若没有源码访问权限，请明确说明，改用原创内容按下述规则独立实现，不要索取密码。若已提供我的角色原稿，以它为准。没有原稿则原创一名成年角色及其随身信物，无需先提问。\n\n先运行 dist/index.html 并记录平静、孤独、希望和人物侧背的基线画面，按仓库说明构建和测试。理解 src/fold/feelings.js 的连续权重、city.js 的街区转轴、stage.js 与 main.js 的镜头和交互，以及 src/midnight/ 下的造型与骨骼。保留同一座城随情绪连续变形、0% 共用基准城、单角色跟拍和离线运行的机制。不要简单替换标题和贴图。\n\n根据新角色的身份、未说出口的愿望和信物，重设计中心地标、天际线、建筑细节、色彩、乐器、十二句心声和十二种三维形变。每种情绪对应可辨认的空间变化。例如孤独可以让桥面垂落、街巷远离，爱意可以让它们重新接通。先把这一对做通，从 0% 拖到 100% 再反向切换，保持地标身份、街区连续和真实立体感，随后自行完成其余十种。不要引入外部世界、分身或大段说明。\n\n角色在实机和影片中使用同一套完整三维网格与骨骼。检查转身、侧背、发梢、衣摆、眨眼、落脚和表情，避免贴片或复制人物。只使用获授权的素材，替换无权继续使用的原画、内嵌资源和音乐。保留相应署名与第三方许可。原角色的比例或模型发生改变时，更新关联测试并说明依据，保留单角色、脚底接触、12 种形变、强度归零及过渡检查。\n\n更新源码、离线入口与制作脚本。运行构建、骨骼和浏览器检查，实看桌面与窄屏截图、快速切换、触控及全程自动演示。检查旧角色的姓名、原画、封面与标题是否残留。离线单文件应无需账号和后台。根据新信物和地标重新设计宣传片过渡，以喜悦、焦虑、孤独、释然、希望串起情绪弧线。交付约 60 秒、1080×1920、30 fps 的实景剪辑，配有授权的音乐、环境声和少量字幕，另交实机操作片、封面及发布文案。\n\n请直接动手并持续修正，最后给出可运行文件、源码、关键截图、实测结果和成片。缺少工具时给出可执行的本地补做脚本，准确区分已执行和未验证部分。未经我另外授权不要推送、覆盖原作或发布。","请直接为我的OC做一座可玩的3D折纸心城。无设定就原创18世纪西欧奇幻主角。Three.js实现同一座城随12种情绪连续变形，强度0–100%，归零还原。喜悦开花，孤独断桥漂远，爱意重连，释然放纸鹤，希望展翼。禁止换图或只变色。单一立体骨骼主角，无分身。少字，支持旋转缩放、触控跟拍和自动演示。交付离线HTML、源码、实测截图和60秒竖屏实景宣传片。无法渲染则交导出脚本并标明未测项。"]
+const drafts=originals.slice()
+const get=id=>document.getElementById(id)
+const field=get('text'), copy=get('copy'), note=get('note'), msg=get('msg')
+const tabs=[...document.querySelectorAll('[data-i]')]
+const info=[
+ '不需要源码。复制后粘贴到 GPT‑6.3 或其他编程助手，直接发送即可。',
+ '已附 GitHub 项目地址。也可上传已获授权的工程，或在编程工具中打开目录。',
+ '快速试做。要保留十二种形变的细节、镜头和交付要求，建议选择从零创作。'
+]
+const labels=['完整提示词','改造提示词','精简提示词']
+let index=0
+function count(){msg.textContent=field.value.length+' 字符 · 当前页可编辑'}
+function show(i){
+ index=i
+ tabs.forEach((el,n)=>el.setAttribute('aria-pressed',String(n===i)))
+ field.value=drafts[i]
+ field.scrollTop=0
+ note.textContent=info[i]
+ copy.querySelector('span').textContent='一键复制'+labels[i]
+ count()
+}
+field.addEventListener('input',()=>{drafts[index]=field.value;count()})
+tabs.forEach((el,i)=>el.addEventListener('click',()=>show(i)))
+copy.addEventListener('click',async()=>{
+ const text=field.value
+ if(!text.trim()){msg.textContent='提示词为空，请先填写。';field.focus();return}
+ let ok=false
+ try { await navigator.clipboard.writeText(text);ok=true } catch{
+   field.focus();field.select()
+   try {ok=document.execCommand('copy')}catch{}
+   if(ok){field.setSelectionRange(0,0);field.scrollTop=0;copy.focus({preventScroll:true})}
+ }
+ msg.textContent=ok?'已复制，粘贴到对话框后发送即可。':'已选中全文，请手动复制。'
+})
+get('save').addEventListener('click',()=>{
+ const url=URL.createObjectURL(new Blob([field.value],{type:'text/plain;charset=utf-8'}))
+ const a=document.createElement('a');a.href=url;a.download='心中之城-'+labels[index]+'.txt'
+ a.click();setTimeout(()=>URL.revokeObjectURL(url),2500)
+})
+get('quick').href='https://chatgpt.com/?q='+encodeURIComponent(originals[2])
+show(0)
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.zip binary
+dist/index.html -text -diff linguist-generated=true
+dist/prompt.html linguist-generated=true
+src/midnight/motion-data.js linguist-generated=true

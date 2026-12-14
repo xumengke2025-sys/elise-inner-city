@@ -1,0 +1,11 @@
+node_modules/
+_render-temp/
+成片/
+*.zip
+*.mp4
+dist/心中之城.html
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101d31">
+<title>心中之城 · 艾莉丝</title>
+<style>/*CSS*/</style></head>
+<body>
+<canvas id="stage" aria-label="艾莉丝心中的折纸城。拖动转动，双击跟随艾莉丝，滚轮或双指缩放。"></canvas>
+<div class="shade" aria-hidden="true"></div>
+<div id="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<header>
+  <div id="mark"></div>
+  <div><h1>心中之城</h1><small>ÉLISE <span>✦</span> 1786</small></div>
+</header>
+<div id="tools" role="group" aria-label="画面与声音"></div>
+<main>
+  <section aria-live="polite" aria-atomic="true">
+    <div id="counter"><em></em><b></b><small>XII</small></div>
+    <h2></h2><p id="line"></p>
+  </section>
+  <label id="scale">
+    <span class="line"></span><span id="ticks"></span><span class="knob"></span>
+    <input id="strength" type="range" min="0" max="100" step="1" value="100" aria-label="情绪强度" title="拖动改变情绪强度">
+    <output for="strength">100%</output>
+  </label>
+</main>
+<footer><div id="staff">
+  <button data-a="prev" class="skip" aria-label="上一种情绪"></button>
+  <nav aria-label="十二道心声" id="moods"></nav>
+  <button data-a="next" class="skip" aria-label="下一种情绪"></button>
+</div></footer>
+<aside id="notice" role="status" hidden></aside>
+<script>/*GAME*/</script></body></html>

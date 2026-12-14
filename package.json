@@ -1,0 +1,26 @@
+{
+  "name": "elise-inner-city",
+  "private": true,
+  "type": "module",
+  "version": "5.0.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/fold-rig.mjs",
+    "test:browser": "node tools/build.mjs && node tools/fold-test.mjs index.html",
+    "test:views": "node tools/build.mjs && node tools/fold-check.mjs",
+    "preview": "node tools/build.mjs && node tools/fold-film.mjs preview v && node tools/fold-film.mjs preview h",
+    "live": "node tools/build.mjs && node tools/fold-live.mjs render && node tools/fold-mix.mjs 漫步 && node tools/fold-master.mjs all live",
+    "film": "node tools/build.mjs && node tools/fold-film.mjs render v all print-v 1.45 3 && node tools/fold-film.mjs render h all print-h 1.45 3 && node tools/fold-master.mjs all v h social",
+    "cover": "node tools/build.mjs && node tools/fold-cover.mjs release",
+    "score": "node tools/fold-samples.mjs && node tools/fold-score.mjs && node tools/fold-mix.mjs",
+    "prompts": "node tools/fold-prompts.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11",
+    "playwright-core": "1.56.1",
+    "prettier": "3.6.2"
+  }
+}
