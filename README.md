@@ -27,6 +27,8 @@
 
 ## 给你的 OC 折一座城
 
+[下载双二维码分享图](https://xumengke2025-sys.github.io/elise-inner-city/share.jpg) · 左边进入游戏，右边打开提示词页。
+
 打开 [提示词页](https://xumengke2025-sys.github.io/elise-inner-city/prompt.html)，选择「从零创作」并一键复制。把整段粘贴给能创建文件和运行代码的助手，例如在你的客户端选择 GPT‑6.3。附上角色原画或一句设定即可，没有设定也能开始。
 
 想了解本项目的做法，可以选择「改造源码」。提示词里附有仓库链接，还可自行下载 [离线提示词页](https://github.com/xumengke2025-sys/elise-inner-city/releases/download/v5.0.0/elise-prompt.html) 或 [纯文本](https://github.com/xumengke2025-sys/elise-inner-city/releases/download/v5.0.0/oc-prompt.txt)。[三份提示词全文](prompts/README.md) 在仓库内也能直接复制。快捷链接只发送固定精简版，是否自动带入内容和可选模型取决于客户端。
